@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="slChrome" x1="80" y1="70" x2="320" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#D4D8E4"/>
+      <stop offset="100%" stop-color="#767C8D"/>
+    </linearGradient>
+  </defs>
+  <path d="M162 72 L176 132 L236 146 L176 160 L162 220 L148 160 L88 146 L148 132 Z" fill="url(#slChrome)" stroke="#FF4CAD" stroke-width="4"/>
+  <path d="M278 130 L289 174 L334 185 L289 196 L278 240 L267 196 L222 185 L267 174 Z" fill="url(#slChrome)" stroke="#FF4CAD" stroke-width="3.5"/>
+  <path d="M124 238 L131 264 L158 271 L131 278 L124 304 L117 278 L90 271 L117 264 Z" fill="#FF79C4"/>
+  <path d="M242 252 L252 290 L290 300 L252 310 L242 348 L232 310 L194 300 L232 290 Z" fill="url(#slChrome)" stroke="#FF4CAD" stroke-width="3"/>
+</svg>

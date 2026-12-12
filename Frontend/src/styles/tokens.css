@@ -1,0 +1,30 @@
+:root {
+  --bg-page: #050507;
+  --bg-elevated: #0b0b10;
+  --bg-panel: #101018;
+  --bg-input: #0a0a0f;
+  --text-primary: #f6f7fb;
+  --text-secondary: #b8bcc9;
+  --text-muted: #8a8f9f;
+
+  --pink-neon: #ff3ca6;
+  --pink-bright: #ff6bc1;
+  --pink-deep: #c91878;
+  --pink-glow: rgba(255, 60, 166, 0.34);
+  --silver-border: rgba(255, 255, 255, 0.16);
+  --silver-strong: rgba(235, 238, 248, 0.42);
+
+  --chrome-gradient: linear-gradient(180deg, #ffffff 0%, #d4d8e4 46%, #7d8394 74%, #f4f6fc 100%);
+  --pink-gradient: linear-gradient(90deg, #ff70bf 0%, #ff339d 52%, #ff5bb3 100%);
+  --card-surface: radial-gradient(130% 90% at 50% 108%, rgba(255, 58, 162, 0.22) 0%, rgba(18, 16, 26, 0.94) 54%, #0a0a0f 100%);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --font-sans: 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Space Grotesk', 'Segoe UI', Impact, 'Arial Black', sans-serif;
+  --max-width: 1280px;
+  --header-height: 76px;
+}

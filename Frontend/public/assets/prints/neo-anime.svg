@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="naFrame" x1="60" y1="100" x2="340" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#FF54B2"/>
+      <stop offset="100%" stop-color="#C8CCD6"/>
+    </linearGradient>
+  </defs>
+  <rect x="64" y="106" width="272" height="176" rx="4" fill="#0B0B11" stroke="url(#naFrame)" stroke-width="4"/>
+  <path d="M84 268 L112 162 C136 120 264 120 288 162 L316 268 Z" fill="#181822"/>
+  <path d="M114 176 C142 134 258 134 286 176 L272 196 C244 166 156 166 128 196 Z" fill="#ECEEF4"/>
+  <path d="M132 184 L186 192 L178 210 L138 206 Z" fill="#07070B"/>
+  <path d="M268 184 L214 192 L222 210 L262 206 Z" fill="#07070B"/>
+  <circle cx="164" cy="197" r="7" fill="#FF4CAD"/>
+  <circle cx="236" cy="197" r="7" fill="#FF4CAD"/>
+  <path d="M126 220 L274 220 L294 278 L106 278 Z" fill="#12121A" stroke="#D7DBE6" stroke-width="2.5"/>
+  <path d="M300 248 L307 272 L332 279 L307 286 L300 310 L293 286 L268 279 L293 272 Z" fill="#FF4CAD"/>
+  <text x="200" y="314" text-anchor="middle" fill="#E6E9F2" font-family="sans-serif" font-weight="700" font-size="18" letter-spacing="6">NEO // 02</text>
+</svg>

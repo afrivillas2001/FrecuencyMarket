@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="fcChrome" x1="120" y1="90" x2="280" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#C8CCD6"/>
+      <stop offset="70%" stop-color="#6F7482"/>
+      <stop offset="100%" stop-color="#F5F7FB"/>
+    </linearGradient>
+    <linearGradient id="fcPink" x1="40" y1="60" x2="360" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF8AD0"/>
+      <stop offset="50%" stop-color="#FF2F9B"/>
+      <stop offset="100%" stop-color="#9A0F5C"/>
+    </linearGradient>
+  </defs>
+  <path d="M200 28 C215 95 245 125 312 105 C270 155 275 182 372 200 C275 218 270 245 312 295 C245 275 215 305 200 372 C185 305 155 275 88 295 C130 245 125 218 28 200 C125 182 130 155 88 105 C155 125 185 95 200 28 Z" stroke="url(#fcPink)" stroke-width="8" fill="rgba(255,47,155,0.12)" stroke-linejoin="round"/>
+  <path d="M46 200 L102 200 L124 166 L146 232 L166 184 L236 226 L262 174 L286 214 L306 200 L356 200" stroke="url(#fcPink)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M168 122 L272 110 C252 142 224 152 194 154 L182 192 L248 186 C234 210 212 218 176 220 L154 292 L124 298 L156 146 Z" fill="url(#fcChrome)" stroke="#1B1B24" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M200 48 L206 72 L230 78 L206 84 L200 108 L194 84 L170 78 L194 72 Z" fill="#FF66BA"/>
+</svg>

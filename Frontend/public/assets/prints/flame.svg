@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="flPink" x1="200" y1="110" x2="200" y2="365" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="35%" stop-color="#FF5CB8"/>
+      <stop offset="100%" stop-color="#9B0B59"/>
+    </linearGradient>
+  </defs>
+  <path d="M56 364 C54 294 86 248 94 202 C108 244 128 242 138 180 C158 228 184 208 200 112 C216 208 242 228 262 180 C272 242 292 244 306 202 C314 248 346 294 344 364 Z" fill="url(#flPink)" stroke="#FFD0EC" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M104 364 C112 316 146 292 162 246 C178 292 190 286 200 218 C210 286 222 292 238 246 C254 292 288 316 296 364 Z" fill="#16101B" opacity="0.55"/>
+  <path d="M200 72 L205 90 L223 95 L205 100 L200 118 L195 100 L177 95 L195 90 Z" fill="#FF6AC0"/>
+</svg>

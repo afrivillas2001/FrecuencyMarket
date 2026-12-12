@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ShirtCustomizer } from '../components/editor/ShirtCustomizer';
+import '../styles/editor.css';
+---
+
+<BaseLayout
+  title="Personalizador · Frecuency"
+  currentPath="/personalizador"
+>
+  <ShirtCustomizer client:only="react" />
+</BaseLayout>

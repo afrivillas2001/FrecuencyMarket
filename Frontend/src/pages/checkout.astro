@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CheckoutView } from '../components/CheckoutView';
+---
+
+<BaseLayout
+  title="Pago y entrega · Frecuency"
+  currentPath="/checkout"
+>
+  <CheckoutView client:load />
+</BaseLayout>

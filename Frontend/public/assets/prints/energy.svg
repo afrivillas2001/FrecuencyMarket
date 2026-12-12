@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" fill="none">
+  <rect x="76" y="84" width="248" height="84" fill="#101016" stroke="#E5E8F2" stroke-width="3.5"/>
+  <rect x="76" y="182" width="248" height="84" fill="#101016" stroke="#E5E8F2" stroke-width="3.5"/>
+  <path d="M98 118 L178 110 L170 138 L104 136 Z" fill="#ECEFF6"/>
+  <path d="M302 118 L222 110 L230 138 L296 136 Z" fill="#ECEFF6"/>
+  <circle cx="144" cy="124" r="9" fill="#0B0B11"/>
+  <circle cx="256" cy="124" r="9" fill="#FF4CAD"/>
+  <path d="M104 220 L182 214 L172 240 L108 238 Z" fill="#ECEFF6"/>
+  <path d="M296 220 L218 214 L228 240 L292 238 Z" fill="#ECEFF6"/>
+  <circle cx="148" cy="226" r="8" fill="#FF4CAD"/>
+  <circle cx="252" cy="226" r="8" fill="#0B0B11"/>
+  <text x="200" y="308" text-anchor="middle" fill="#F2F4F8" font-family="sans-serif" font-weight="700" font-size="28" letter-spacing="4">エネルギー</text>
+</svg>

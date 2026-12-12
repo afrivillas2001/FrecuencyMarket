@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CartView } from '../components/CartView';
+---
+
+<BaseLayout
+  title="Carrito · Frecuency"
+  currentPath="/carrito"
+>
+  <CartView client:load />
+</BaseLayout>

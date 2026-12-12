@@ -1,0 +1,168 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ShirtPreviewSvg } from '../components/ShirtPreviewSvg';
+---
+
+<BaseLayout
+  title="Frecuency · Estudio de camisetas personalizadas"
+  currentPath="/"
+>
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div>
+        <p class="hero-eyebrow">CUSTOM WEAR STUDIO</p>
+        <h1 class="hero-title">
+          <span class="chrome-text">TU ESTILO.</span>
+          <br />
+          <span class="neon-text">TU FRECUENCIA.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Diseña camisetas únicas que representen tu identidad. Sube tu imagen,
+          combínala con texto y visualiza el resultado al instante.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="/personalizador" class="btn-primary">
+            <span>Crea tu diseño</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="#como-funciona" class="btn-secondary">Cómo funciona</a>
+          <a href="/catalogo" class="btn-ghost">Explorar catálogo</a>
+        </div>
+
+        <div class="hero-perks">
+          <div class="hero-perk">
+            <span class="hero-perk-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M8 4h8l4 4-3 3-2-1.5V20H9V9.5L7 11 4 8l4-4z" />
+              </svg>
+            </span>
+            <span>Personalización total</span>
+          </div>
+          <div class="hero-perk">
+            <span class="hero-perk-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" />
+              </svg>
+            </span>
+            <span>Alta calidad de impresión</span>
+          </div>
+          <div class="hero-perk">
+            <span class="hero-perk-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="7" width="13" height="9" rx="1.5" />
+                <path d="M15 10h4l3 3v3h-7z" />
+                <circle cx="7" cy="18" r="1.8" />
+                <circle cx="18" cy="18" r="1.8" />
+              </svg>
+            </span>
+            <span>Envíos a todo el país</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-showcase" aria-label="Vista previa de estilos Frecuency">
+        <div class="hero-orbit-ring" aria-hidden="true"></div>
+        <div class="hero-shirts-pair">
+          <div class="hero-shirt-card hero-shirt-card--raised">
+            <ShirtPreviewSvg
+              colorId="negro"
+              printSrc="/assets/prints/frecuency-core.svg"
+              alt="Camiseta negra con emblema Frecuency Core"
+            />
+            <p class="hero-shirt-caption">Frecuency Core · Negro</p>
+          </div>
+          <div class="hero-shirt-card">
+            <ShirtPreviewSvg
+              colorId="blanco"
+              printSrc="/assets/prints/tribal-wave.svg"
+              alt="Camiseta blanca con diseño Tribal Wave"
+            />
+            <p class="hero-shirt-caption">Tribal Wave · Blanco</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="container">
+      <h2 class="section-heading">Nuestro catálogo</h2>
+      <div class="home-categories">
+        <a href="/catalogo" class="category-card">
+          <div class="category-thumb">
+            <ShirtPreviewSvg
+              colorId="blanco"
+              printSrc="/assets/prints/frecuency-core.svg"
+              alt="Camisetas clásicas"
+            />
+          </div>
+          <span class="category-label">
+            <span>Camisetas</span>
+            <span aria-hidden="true">→</span>
+          </span>
+        </a>
+
+        <a href="/catalogo?categoria=Oversize" class="category-card">
+          <div class="category-thumb">
+            <ShirtPreviewSvg
+              colorId="negro"
+              printSrc="/assets/prints/neo-anime.svg"
+              alt="Camisetas oversize"
+            />
+          </div>
+          <span class="category-label">
+            <span>Oversize</span>
+            <span aria-hidden="true">→</span>
+          </span>
+        </a>
+
+        <a href="/catalogo?categoria=Unisex" class="category-card">
+          <div class="category-thumb">
+            <ShirtPreviewSvg
+              colorId="rosa"
+              printSrc="/assets/prints/starline.svg"
+              alt="Camisetas unisex"
+            />
+          </div>
+          <span class="category-label">
+            <span>Unisex</span>
+            <span aria-hidden="true">→</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona" class="section-block">
+    <div class="container">
+      <h2 class="section-heading">Cómo funciona</h2>
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-num">1</span>
+          <h3>Elige base o empieza en blanco</h3>
+          <p>
+            Selecciona un gráfico del catálogo o abre el personalizador con la
+            camiseta base lista para tu idea.
+          </p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">2</span>
+          <h3>Combina capas en el lienzo</h3>
+          <p>
+            Añade textos editables, sube imágenes PNG o JPEG, mueve, escala,
+            gira y ordena cada capa por separado.
+          </p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">3</span>
+          <h3>Revisa tu diseño y simula el pedido</h3>
+          <p>
+            Guarda una miniatura real de tu camiseta en el carrito de prueba y
+            completa el recorrido de entrega ficticia.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CatalogExplorer } from '../components/CatalogExplorer';
+---
+
+<BaseLayout
+  title="Catálogo · Frecuency"
+  currentPath="/catalogo"
+>
+  <section class="catalog-banner">
+    <div class="container catalog-banner-inner">
+      <div>
+        <p class="catalog-eyebrow">CATÁLOGO</p>
+        <h1 class="catalog-title">
+          <span class="chrome-text">NUESTRAS</span>
+          <br />
+          <span class="neon-text">CAMISETAS</span>
+        </h1>
+      </div>
+      <p class="catalog-lead">
+        Diseños exclusivos, tendencias urbanas y la posibilidad de crear el tuyo
+        directamente en el personalizador.
+      </p>
+    </div>
+  </section>
+
+  <CatalogExplorer client:load />
+</BaseLayout>
